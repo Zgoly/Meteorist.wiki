@@ -1,5 +1,3 @@
-# Meteorist wiki
-
 Welcome to the Meteorist wiki `beta`! Here you can find detailed information about Meteorist features _(No pictures yet)_.
 
 Modules
