@@ -25,7 +25,7 @@ Settings:
 
 
 ## Auto Heal
-Writes "/heal" command in chat when hunger level is low. This will work if server you are playing on has plugin for this command.
+Writes "/heal" command in chat when health level is low. This will work if server you are playing on has plugin for this command.
 
 Settings:
 |Setting|Description|Default|
@@ -44,7 +44,7 @@ Settings:
 |Mode|The mode used.|Logout, Command|Logout|
 |Command|Send command in chat.|If Command Mode selected.|/spawn|
 |Range|Disconnects if player in range.||5|
-|Ignore Friends|Ignore friends?|s|true|
+|Ignore Friends|Ignore friends?||true|
 |Toggle Off|Disables Auto Leave after usage.||true|
 
 
@@ -65,3 +65,32 @@ Settings:
 |Main Line Color|The color of the lines of the blocks being rendered.||rgba(255, 0, 0, 100)|
 |Hologram Side Color|The color of the sides of the blocks being rendered.||rgba(255, 255, 0, 40)|
 |Hologram Line Color|The color of the lines of the blocks being rendered.||rgba(255, 255, 0, 100)|
+
+
+## Auto Login
+Automatically logs in your account. 
+
+**WARNING! АХТУНГ!**
+
+Your password will be saved in the Meteor config, so **don't share** it with anyone.
+
+Settings:
+|Setting|Description|Default|
+|--|--|--|
+|Login Command|Login command.|/login|
+|Show Password|Show password.|false|
+|Your Password|Your password.|1234|
+|Server Only|Use Auto Login only on server.|true|
+
+
+## Сontainer Сleaner
+Throw items from container.
+
+Settings:
+|Setting|Description|Available|Default|
+|--|--|--|--|
+|Mode|"Blacklist" - throw items from list; "Whitelist" - keep items from list, throw others.|Blacklist, Whitelist|Blacklist|
+|Change Throw Angle|Change throw angle if you want throw items out of the way you're looking.||true|
+|Throw Angle|For example, "-30" is throw over container, "90" is throw under your legs.||0|
+|Chests|||true|
+|Shulker Boxes|||true|
