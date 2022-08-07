@@ -70,7 +70,7 @@ Settings:
 ## Auto Login
 Automatically logs in your account. 
 
-**WARNING! АХТУНГ!**
+### WARNING! АХТУНГ!
 
 Your password will be saved in the Meteor config, so **don't share** it with anyone.
 
@@ -94,3 +94,15 @@ Settings:
 |Throw Angle|For example, "-30" is throw over container, "90" is throw under your legs.||0|
 |Chests|||true|
 |Shulker Boxes|||true|
+
+
+## High Jump
+Makes you jump higher than normal using regular jumps.
+
+Settings:
+|Setting|Description|Default|
+|--|--|--|
+|Jump Multiplier|Jump height multiplier.|1|
+|Delay|Delay between jumps in ticks (1 sec = 20 ticks).|3|
+
+### End
