@@ -105,4 +105,30 @@ Settings:
 |Jump Multiplier|Jump height multiplier.|1|
 |Delay|Delay between jumps in ticks (1 sec = 20 ticks).|3|
 
+
+## Item Sucker
+Sucks up all items on the ground. Note that it uses Baritone for navigation, so if Baritone is running, pause it.
+
+Settings:
+|Setting|Description|Available|Default|
+|--|--|--|--|
+|Range|Range.||3.5|
+|Change Speed|Change player moving speed.||true|
+|Speed|Speed.|If Change Speed = true|20|
+|Go Back|When item is picked up, you will return to start position.||true|
+
+
+## Item Sucker
+Flight that using jumps for fly. No fall recommended. This module will help if server you are playing on doesn't allow flying but does allow AirJump.
+
+Settings:
+|Setting|Description|Available|Default|
+|--|--|--|--|
+|Range|Range.||3.5|
+|Speed|Flight speed.||5|
+|Change Y Axis Force|Force of change y-axis.||1|
+|Scroll To Speed|Allows change speed using scroll wheel.||true|
+|Scroll Sensitivity|Change speed using scroll wheel sensitivity.|If Scroll To Speed = true|1|
+
+
 ### End
