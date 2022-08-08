@@ -1,4 +1,4 @@
-Welcome to the Meteorist wiki `beta`! Here you can find detailed information about Meteorist features _(No pictures yet)_.
+Welcome to the Meteorist Wiki! Here you can find detailed information about Meteorist features _(No pictures yet)_.
 
 # Modules
 ## Auto Feed
@@ -162,4 +162,10 @@ Settings:
 |Range|Range.||3.5|
 |Look Range|Look range.||5|
 
-### End
+# Commands
+## Coordinates
+Copies your coordinates to the clipboard.
+
+Aliases: `/coordinates`, `/coords`, `/position`, `/pos`
+
+`/coordinates share_in_chat` -> Share your coordinates in chat
