@@ -13,7 +13,9 @@ Settings:
 
 
 ## Auto Floor
-Put blocks under you like "scaffold" module, but in range. **Still in development.**
+`Not Finished`
+
+Put blocks under you like "scaffold" module, but in range.
 
 Settings:
 |Setting|Description|Default|
@@ -147,6 +149,8 @@ Settings:
 
 
 ## ZKillaura
+`Not Finished`
+
 Killaura.
 
 Settings:
