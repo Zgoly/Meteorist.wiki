@@ -130,5 +130,32 @@ Settings:
 |Scroll To Speed|Allows change speed using scroll wheel.||true|
 |Scroll Sensitivity|Change speed using scroll wheel sensitivity.|If Scroll To Speed = true|1|
 
+## New Velocity
+Velocity that can bypass some anti-cheats. Instead of not pushing, you can push up, but not in sides.
+
+
+## Slot Click
+Automatically clicks on slot.
+
+Settings:
+|Setting|Description|Available|Default|
+|--|--|--|--|
+|Mode|The mode used.|Throw, Quick Move, Swap, Pickup|Throw|
+|Slot|Slot number to click. For example, in a double chest, "1" is first slot, "54" is last.||1|
+|Mouse Button|"0" - left mouse button, "1" - right mouse button.||0|
+|Delay|Delay in ticks (1 sec = 20 ticks).||10|
+
+
+## ZKillaura
+Killaura.
+
+Settings:
+|Setting|Description|Available|Default|
+|--|--|--|--|
+|Targets|Targets to attack.||Player|
+|On Jump|Attack on jump.||true|
+|Fall Range|Fall range.|If On Jump = true|0.4|
+|Range|Range.||3.5|
+|Look Range|Look range.||5|
 
 ### End
