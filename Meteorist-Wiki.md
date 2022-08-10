@@ -9,7 +9,7 @@ Settings:
 |--|--|--|
 |Feed Command|Command to refill hunger bar.|/feed|
 |Hunger Level|Hunger level at which to send the command.|12|
-|Delay|Delay after sending a command in ticks (1 sec = 20 ticks).|20|
+|Delay|Delay after sending a command in ticks (20 ticks = 1 sec).|20|
 
 
 ## Auto Floor
@@ -34,7 +34,7 @@ Settings:
 |--|--|--|
 |Heal Command|Command to refill health bar.|/feed|
 |Health Level|Health level at which to send the command.|10|
-|Delay|Delay after sending a command in ticks (1 sec = 20 ticks).|20|
+|Delay|Delay after sending a command in ticks (20 ticks = 1 sec).|20|
 
 
 ## Auto Leave
@@ -81,7 +81,7 @@ Settings:
 |--|--|--|
 |Login Command|Command to login.|/login|
 |Server Only|Use Auto Login only on server.|true|
-|Delay|Delay before send command in ticks (1 sec = 20 ticks).|20|
+|Delay|Delay before send command in ticks (20 ticks = 1 sec).|20|
 
 ## Сontainer Сleaner
 Throw items from container.
@@ -103,7 +103,7 @@ Settings:
 |Setting|Description|Default|
 |--|--|--|
 |Jump Multiplier|Jump height multiplier.|1|
-|Delay|Delay between jumps in ticks (1 sec = 20 ticks).|3|
+|Delay|Delay between jumps in ticks (20 ticks = 1 sec).|3|
 
 
 ## Item Sucker
@@ -143,7 +143,7 @@ Settings:
 |Mode|The mode used.|Throw, Quick Move, Swap, Pickup|Throw|
 |Slot|Slot number to click. For example, in a double chest, "1" is first slot, "54" is last.||1|
 |Mouse Button|"0" - left mouse button, "1" - right mouse button.||0|
-|Delay|Delay in ticks (1 sec = 20 ticks).||10|
+|Delay|Delay in ticks (20 ticks = 1 sec).||10|
 
 
 ## ZKillaura
