@@ -96,16 +96,6 @@ Settings:
 |Shulker Boxes|||true|
 
 
-## Jump Jump
-Makes you jump higher than normal using multiple jumps.
-
-Settings:
-|Setting|Description|Default|
-|--|--|--|
-|Jumps Number|Number of jumps to be made.|2|
-|Delay|Delay between jumps in ticks (20 ticks = 1 sec).|3|
-
-
 ## Item Sucker
 Sucks up all items on the ground. Note that it uses Baritone for navigation, so if Baritone is running, pause it.
 
@@ -129,6 +119,17 @@ Settings:
 |Change Y Axis Force|Force of change y-axis.||1|
 |Scroll To Speed|Allows change speed using scroll wheel.||true|
 |Scroll Sensitivity|Change speed using scroll wheel sensitivity.|If Scroll To Speed = true|1|
+
+
+## Jump Jump
+Makes you jump higher than normal using multiple jumps.
+
+Settings:
+|Setting|Description|Default|
+|--|--|--|
+|Jumps Number|Number of jumps to be made.|2|
+|Delay|Delay between jumps in ticks (20 ticks = 1 sec).|3|
+
 
 ## New Velocity
 Velocity that can bypass some anti-cheats. Instead of not pushing, you can push up, but not in sides.
