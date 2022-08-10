@@ -97,12 +97,12 @@ Settings:
 
 
 ## Jump Jump
-Makes you jump higher than normal using jumps.
+Makes you jump higher than normal using multiple jumps.
 
 Settings:
 |Setting|Description|Default|
 |--|--|--|
-|Jump Multiplier|Jump height multiplier.|1|
+|Jumps Number|Number of jumps to be made.|2|
 |Delay|Delay between jumps in ticks (20 ticks = 1 sec).|3|
 
 
