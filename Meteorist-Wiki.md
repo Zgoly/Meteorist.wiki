@@ -114,13 +114,13 @@ Sucks up all items on the ground. Note that it uses Baritone for navigation, so 
 Settings:
 |Setting|Description|Available|Default|
 |--|--|--|--|
-|Range|Range.||3.5|
+|Range|Range, in which items will be sucked.||3.5|
 |Change Speed|Change player moving speed.||true|
-|Speed|Speed.|If Change Speed = true|20|
-|Go Back|When item is picked up, you will return to start position.||true|
+|Speed|Player moving speed.|If Change Speed = true|20|
+|Go Back|When all items is picked up, you will return to start position.||true|
 
 
-## Item Sucker
+## Jump Flight
 Flight that using jumps for fly. No fall recommended. This module will help if server you are playing on doesn't allow flying but does allow AirJump.
 
 Settings:
