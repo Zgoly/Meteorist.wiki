@@ -96,8 +96,8 @@ Settings:
 |Shulker Boxes|||true|
 
 
-## High Jump
-Makes you jump higher than normal using regular jumps.
+## Jump Jump
+Makes you jump higher than normal using jumps.
 
 Settings:
 |Setting|Description|Default|
