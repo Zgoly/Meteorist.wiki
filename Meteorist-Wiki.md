@@ -7,7 +7,7 @@ Writes "/feed" command in chat when hunger level is low. This will work if serve
 Settings:
 |Setting|Description|Default|
 |--|--|--|
-|Feed Command|Your command to feed.|/feed|
+|Feed Command|Command to refill hunger bar.|/feed|
 |Hunger Level|Hunger level at which to send the command.|12|
 |Delay|Delay after sending a command in ticks (1 sec = 20 ticks).|20|
 
@@ -21,7 +21,7 @@ Settings:
 |Setting|Description|Default|
 |--|--|--|
 |Blocks|Blocks to place.|Cobblestone|
-|Rotate|Rotate head?|true|
+|Rotate|Rotate head when placing a block.|true|
 |Horizontal Range|Range in which blocks will be placed.|1|
 |Vertical Range|Distance after which blocks will be placed by "Y" axis.|1|
 
@@ -32,7 +32,7 @@ Writes "/heal" command in chat when health level is low. This will work if serve
 Settings:
 |Setting|Description|Default|
 |--|--|--|
-|Heal Command|Your command to heal.|/feed|
+|Heal Command|Command to refill health bar.|/feed|
 |Health Level|Health level at which to send the command.|10|
 |Delay|Delay after sending a command in ticks (1 sec = 20 ticks).|20|
 
@@ -79,11 +79,9 @@ Your password will be saved in the Meteor config, so **don't share** it with any
 Settings:
 |Setting|Description|Default|
 |--|--|--|
-|Login Command|Login command.|/login|
-|Show Password|Show password.|false|
-|Your Password|Your password.|1234|
+|Login Command|Command to login.|/login|
 |Server Only|Use Auto Login only on server.|true|
-
+|Delay|Delay before send command in ticks (1 sec = 20 ticks).|20|
 
 ## Сontainer Сleaner
 Throw items from container.
