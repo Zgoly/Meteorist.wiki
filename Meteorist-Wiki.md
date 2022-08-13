@@ -27,7 +27,7 @@ Settings:
 |Delay|Delay after placing block(s) in ticks (20 ticks = 1 sec).||1|
 |Range|Range in which block(s) will be placed.||1|
 |Vertical Offset|Vertical distance after which blocks will be placed.||1|
-|Show|Shows overlay of suggested places for light.||true|
+|Show|Shows overlay of the blocks being placed.||true|
 |Main Side Color|The color of the sides of the blocks being rendered.||rgba(0, 200, 200, 40)|
 |Main Line Color|The color of the lines of the blocks being rendered.||rgba(0, 200, 200, 100)|
 
