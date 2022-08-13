@@ -13,17 +13,23 @@ Settings:
 
 
 ## Auto Floor
-`Not Finished`
 
 Put blocks under you like "scaffold" module, but in range.
 
 Settings:
-|Setting|Description|Default|
-|--|--|--|
-|Blocks|Blocks to place.|Cobblestone|
-|Rotate|Rotate head when placing a block.|true|
-|Horizontal Range|Range in which blocks will be placed.|1|
-|Vertical Range|Distance after which blocks will be placed by "Y" axis.|1|
+|Setting|Description||Default|
+|--|--|--|--|
+|Blocks|Blocks to place.|Available|Cobblestone|
+|Rotate|Rotate head when placing a block.||true|
+|Skip|Skip block if impossible to place.||true|
+|Check Entities|Check if any entities interfering with block placement. Example - player.|If Skip = true|true|
+|Max Blocks Per Tick|Maximum blocks to try to place per tick.||1|
+|Delay|Delay after placing block(s) in ticks (20 ticks = 1 sec).||1|
+|Range|Range in which block(s) will be placed.||1|
+|Vertical Offset|Vertical distance after which blocks will be placed.||1|
+|Show|Shows overlay of suggested places for light.||true|
+|Main Side Color|The color of the sides of the blocks being rendered.||rgba(0, 200, 200, 40)|
+|Main Line Color|The color of the lines of the blocks being rendered.||rgba(0, 200, 200, 100)|
 
 
 ## Auto Heal
@@ -82,6 +88,7 @@ Settings:
 |Login Command|Command to login.|/login|
 |Server Only|Use Auto Login only on server.|true|
 |Delay|Delay before send command in ticks (20 ticks = 1 sec).|20|
+
 
 ## Сontainer Сleaner
 Throw items from container.
