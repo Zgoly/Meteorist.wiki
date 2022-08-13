@@ -2,7 +2,7 @@ Welcome to the Meteorist Wiki! Here you can find detailed information about Mete
 
 # Modules
 ## Auto Feed
-Writes "/feed" command in chat when hunger level is low. This will work if server you are playing on has plugin for this command.
+Writes "/feed" command in chat when hunger level is low. This will work if server you are playing on has plugin for this command. Default command is /feed, but you can change it.
 
 Settings:
 |Setting|Description|Default|
@@ -33,7 +33,7 @@ Settings:
 
 
 ## Auto Heal
-Writes "/heal" command in chat when health level is low. This will work if server you are playing on has plugin for this command.
+Writes "/heal" command in chat when health level is low. This will work if server you are playing on has plugin for this command. Default command is /heal, but you can change it.
 
 Settings:
 |Setting|Description|Default|
@@ -45,6 +45,7 @@ Settings:
 
 ## Auto Leave
 Automatically leaves if player in range. Can help if you are playing on a semi grief server with a limited world barrier.
+_Meteor has Auto Log, but this module has different settings that are better for non-anarchy servers._
 
 Settings:
 |Setting|Description|Available|Default|
@@ -57,7 +58,7 @@ Settings:
 
 
 ## Auto Light
-Shows best place to place light source block. It will help if you need to light a long Highway. It can also place light source blocks for you.
+Shows best place to place light source block. It will help if you need to light a long Highway. It can also place light source blocks for you. May not work on some servers.
 
 Settings:
 |Setting|Description|Available|Default|
@@ -91,7 +92,7 @@ Settings:
 
 
 ## Сontainer Сleaner
-Throw items from container.
+Throw items from container. May not work on some servers.
 
 Settings:
 |Setting|Description|Available|Default|
@@ -116,7 +117,7 @@ Settings:
 
 
 ## Jump Flight
-Flight that using jumps for fly. No fall recommended. This module will help if server you are playing on doesn't allow flying but does allow AirJump.
+Flight that using jumps for fly. No fall recommended. This module will help if server you are playing on doesn't allow flying but does allow AirJump. Same as Speed + AirJump, but speed can be changed using scroll wheel.
 
 Settings:
 |Setting|Description|Available|Default|
@@ -143,7 +144,7 @@ Velocity that can bypass some anti-cheats. Instead of not pushing, you can push 
 
 
 ## Slot Click
-Automatically clicks on slot.
+Automatically clicks on slot. This works on any storage that has slots.
 
 Settings:
 |Setting|Description|Available|Default|
