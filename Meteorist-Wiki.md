@@ -176,3 +176,9 @@ Copies your coordinates to the clipboard.
 Aliases: `/coordinates`, `/coords`, `/position`, `/pos`
 
 `/coordinates share_in_chat` -> Share your coordinates in chat
+
+# Info
+## Programs that I used
+- [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download) - Creating / editing addon
+- [Inkscape](https://inkscape.org/release) - Creating logo
+- [GIMP](https://inkscape.org/release) - Creating banner / other stuff
