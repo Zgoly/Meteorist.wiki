@@ -179,6 +179,6 @@ Aliases: `/coordinates`, `/coords`, `/position`, `/pos`
 
 # Info
 ## Programs that I used
-- [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download) - Creating / editing addon
-- [Inkscape](https://inkscape.org/release) - Creating logo
-- [GIMP](https://inkscape.org/release) - Creating banner / other stuff
+- [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download) - for creating / editing addon
+- [Inkscape](https://inkscape.org/release) - for creating logo
+- [GIMP](https://inkscape.org/release) - for creating banner / other stuff
