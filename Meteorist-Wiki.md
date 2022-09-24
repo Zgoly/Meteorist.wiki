@@ -1,3 +1,4 @@
+# No longer updated
 Welcome to the Meteorist Wiki! Here you can find detailed information about Meteorist features _(No pictures yet)_.
 
 # Modules
