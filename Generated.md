@@ -7,6 +7,9 @@ Please note that all content after this text is **generated** through automated 
 
 # Meteorist
 ## Auto Feed
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoFeed.java)
+
 ### Writes command in chat when hunger level is low.
 
 + #### Feed Command
@@ -31,10 +34,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `20`
   + Max value: `2147483647`
   + Max slider value: `40`
+
+[Go back to module ⬆️](#auto-feed)
 ***
 
 
 ## Auto Fix
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoFix.java)
+
 ### Writes command in chat when item close to break.
 
 + #### Fix Command
@@ -74,10 +82,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `20`
   + Max value: `2147483647`
   + Max slider value: `40`
+
+[Go back to module ⬆️](#auto-fix)
 ***
 
 
 ## Auto Heal
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoHeal.java)
+
 ### Writes command in chat when health level is low.
 
 + #### Heal Command
@@ -102,10 +115,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `20`
   + Max value: `2147483647`
   + Max slider value: `40`
+
+[Go back to module ⬆️](#auto-heal)
 ***
 
 
 ## Auto Leave
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoLeave.java)
+
 ### Automatically leaves if player in range.
 
 + #### Mode
@@ -146,10 +164,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `20`
   + Max value: `2147483647`
   + Max slider value: `40`
+
+[Go back to module ⬆️](#auto-leave)
 ***
 
 
 ## Auto Light
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoLight.java)
+
 ### Shows best place to place light source block.
 
 + #### Mode
@@ -220,10 +243,15 @@ Please note that all content after this text is **generated** through automated 
   The color of the lines of the blocks being rendered.
   + Class name: `ColorSetting`
   + <u>Default value</u>: `rgba(255, 255, 0, 100)`
+
+[Go back to module ⬆️](#auto-light)
 ***
 
 
 ## Auto Login
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoLogin.java)
+
 ### Automatically logs in your account.
 
 + #### Login Command
@@ -244,10 +272,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `20`
   + Max value: `2147483647`
   + Max slider value: `40`
+
+[Go back to module ⬆️](#auto-login)
 ***
 
 
 ## Auto Sleep
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoSleep.java)
+
 ### Gets into bed automatically for you.
 
 + #### Bed Search Radius
@@ -302,10 +335,15 @@ Please note that all content after this text is **generated** through automated 
   Don't go to bed if you're in a dimension like nether/end.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `true`
+
+[Go back to module ⬆️](#auto-sleep)
 ***
 
 
 ## Auto Sneak
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoSneak.java)
+
 ### Automatically sneaks at block edge (idea by kokqi).
 
 + #### Width
@@ -355,10 +393,15 @@ Please note that all content after this text is **generated** through automated 
   The color of the lines of box when sneaking.
   + Class name: `ColorSetting`
   + <u>Default value</u>: `rgba(0, 255, 0, 100)`
+
+[Go back to module ⬆️](#auto-sneak)
 ***
 
 
 ## Dm Spam
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/DmSpam.java)
+
 ### Spams messages in players direct messages.
 
 + #### Message Command
@@ -440,10 +483,15 @@ Please note that all content after this text is **generated** through automated 
   Logs debug information in the chat.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `false`
+
+[Go back to module ⬆️](#dm-spam)
 ***
 
 
 ## Entity Use
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/EntityUse.java)
+
 ### Right clicks on entities with item in your hand.
 
 + #### Entities
@@ -484,10 +532,15 @@ Please note that all content after this text is **generated** through automated 
   Sends rotation packets to the server when clicking on entity.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `true`
+
+[Go back to module ⬆️](#entity-use)
 ***
 
 
 ## Item Sucker
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/ItemSucker.java)
+
 ### Automatically collects items on the ground, with various customizable behaviors.
 
 + #### Item Filtering Mode
@@ -533,10 +586,15 @@ Please note that all content after this text is **generated** through automated 
   Automatically return the player to their initial position once all items have been collected.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `true`
+
+[Go back to module ⬆️](#item-sucker)
 ***
 
 
 ## Jump Flight
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/JumpFlight.java)
+
 ### Flight that using jumps for fly. No fall recommended.
 
 + #### Speed
@@ -570,10 +628,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `1.0`
   + Max value: `5.0`
   + Max slider value: `5.0`
+
+[Go back to module ⬆️](#jump-flight)
 ***
 
 
 ## Jump Jump
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/JumpJump.java)
+
 ### Makes you jump higher than normal using multiple jumps.
 
 + #### Jumps Number
@@ -593,10 +656,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `3`
   + Max value: `1200`
   + Max slider value: `10`
+
+[Go back to module ⬆️](#jump-jump)
 ***
 
 
 ## Placer
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/Placer.java)
+
 ### Places blocks in range.
 
 + #### Rotate Head
@@ -640,10 +708,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `1`
   + Max value: `120`
   + Max slider value: `40`
+
+[Go back to module ⬆️](#placer)
 ***
 
 
 ## Slot Click
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/SlotClick.java)
+
 ### Module that automates clicking on slots.
 
 + #### Action Mode
@@ -717,10 +790,15 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `50`
   + Max value: `2147483647`
   + Max slider value: `1000`
+
+[Go back to module ⬆️](#slot-click)
 ***
 
 
 ## Z Aimbot
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/ZAimbot.java)
+
 ### Smart aimbot that takes many settings into account when targeting.
 
 + #### Entities
@@ -819,10 +897,15 @@ Please note that all content after this text is **generated** through automated 
   Allow aiming through walls.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `false`
+
+[Go back to module ⬆️](#z-aimbot)
 ***
 
 
 ## Z Kill Aura
+
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/ZKillaura.java)
+
 ### Killaura which only attacks target if you aim at it.
 
 + #### Entities
@@ -938,3 +1021,5 @@ Please note that all content after this text is **generated** through automated 
   Makes hand swing visible client-side.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `true`
+
+[Go back to module ⬆️](#z-kill-aura)
