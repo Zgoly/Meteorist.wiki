@@ -8,7 +8,7 @@ Please note that all content after this text is **generated** through automated 
 # Meteorist
 ## Auto Feed
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoFeed.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFeed.java)
 
 ### Writes command in chat when hunger level is low.
 
@@ -41,7 +41,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Fix
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoFix.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFix.java)
 
 ### Writes command in chat when item close to break.
 
@@ -89,7 +89,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Heal
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoHeal.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoHeal.java)
 
 ### Writes command in chat when health level is low.
 
@@ -122,7 +122,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Leave
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoLeave.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLeave.java)
 
 ### Automatically leaves if player in range.
 
@@ -171,7 +171,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Light
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoLight.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLight.java)
 
 ### Shows best place to place light source block.
 
@@ -250,7 +250,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Login
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoLogin.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLogin.java)
 
 ### Automatically logs in your account.
 
@@ -279,7 +279,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Sleep
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoSleep.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoSleep.java)
 
 ### Gets into bed automatically for you.
 
@@ -342,7 +342,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Sneak
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/AutoSneak.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoSneak.java)
 
 ### Automatically sneaks at block edge (idea by kokqi).
 
@@ -400,7 +400,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Dm Spam
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/DmSpam.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/DmSpam.java)
 
 ### Spams messages in players direct messages.
 
@@ -490,7 +490,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Entity Use
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/EntityUse.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/EntityUse.java)
 
 ### Right clicks on entities with item in your hand.
 
@@ -539,7 +539,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Item Sucker
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/ItemSucker.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ItemSucker.java)
 
 ### Automatically collects items on the ground, with various customizable behaviors.
 
@@ -593,7 +593,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Jump Flight
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/JumpFlight.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/JumpFlight.java)
 
 ### Flight that using jumps for fly. No fall recommended.
 
@@ -635,7 +635,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Jump Jump
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/JumpJump.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/JumpJump.java)
 
 ### Makes you jump higher than normal using multiple jumps.
 
@@ -663,7 +663,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Placer
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/Placer.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/Placer.java)
 
 ### Places blocks in range.
 
@@ -715,7 +715,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Slot Click
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/SlotClick.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/SlotClick.java)
 
 ### Module that automates clicking on slots.
 
@@ -797,7 +797,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Z Aimbot
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/ZAimbot.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ZAimbot.java)
 
 ### Smart aimbot that takes many settings into account when targeting.
 
@@ -904,7 +904,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Z Kill Aura
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../../blob/main/src/main/java/zgoly/meteorist/modules/ZKillaura.java)
+[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ZKillaura.java)
 
 ### Killaura which only attacks target if you aim at it.
 
