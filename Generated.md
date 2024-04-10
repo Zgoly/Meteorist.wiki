@@ -193,7 +193,7 @@ Please note that all content after this text is **generated** through automated 
 + #### Blocks
   Light blocks to check.
   + Class name: `BlockListSetting`
-  + <u>Default value</u>: `Факел`
+  + <u>Default value</u>: `Torch`
 
 + #### Place
   Place blocks.
@@ -557,12 +557,12 @@ Please note that all content after this text is **generated** through automated 
 + #### Item Whitelist
   Items to be exclusively collected by the item sucker.
   + Class name: `ItemListSetting`
-  + <u>Default value</u>: `Алмаз`
+  + <u>Default value</u>: `Diamond`
 
 + #### Item Blacklist
   Items which the item sucker should ignore.
   + Class name: `ItemListSetting`
-  + <u>Default value</u>: `Ядовитый картофель`
+  + <u>Default value</u>: `Poisonous Potato`
 
 + #### Sucking Range
   Range within which the Baritone can collect items.
