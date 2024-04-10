@@ -8,7 +8,7 @@ Please note that all content after this text is **generated** through automated 
 # Meteorist
 ## Auto Feed
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFeed.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFeed.java)
 
 ### Writes command in chat when hunger level is low.
 
@@ -41,7 +41,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Fix
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFix.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFix.java)
 
 ### Writes command in chat when item close to break.
 
@@ -89,7 +89,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Heal
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoHeal.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoHeal.java)
 
 ### Writes command in chat when health level is low.
 
@@ -122,9 +122,13 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Leave
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLeave.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLeave.java)
 
-### Automatically leaves if player in range.
+### Automatically leaves if entity in range.
+
++ #### Entities
+  Entity types to react on.
+  + Class name: `EntityTypeListSetting`
 
 + #### Mode
   The mode used.
@@ -132,29 +136,15 @@ Please note that all content after this text is **generated** through automated 
   + Available values: `Logout`, `Commands`
   + <u>Default value</u>: `Logout`
 
++ #### Message
+  Message to show after logging out.
+  + Class name: `StringSetting`
+  + <u>Default string</u>: `[Auto Leave] Found entity in radius.`
+
 + #### Commands
   Commands to send.
   + Class name: `StringListSetting`
   + <u>Default list</u>: `/spawn`
-
-+ #### Range
-  Leaves if player in range.
-  + Class name: `IntSetting`
-  + Min value: `1`
-  + Min slider value: `1`
-  + <u>Default value</u>: `5`
-  + Max value: `2147483647`
-  + Max slider value: `10`
-
-+ #### Ignore Friends
-  Don't react on players, added in friends.
-  + Class name: `BoolSetting`
-  + <u>Default value</u>: `true`
-
-+ #### Toggle Off
-  Disables Auto Leave after usage.
-  + Class name: `BoolSetting`
-  + <u>Default value</u>: `false`
 
 + #### Delay
   Delay after sending a commands in ticks (20 ticks = 1 sec).
@@ -165,13 +155,32 @@ Please note that all content after this text is **generated** through automated 
   + Max value: `2147483647`
   + Max slider value: `40`
 
++ #### Range
+  Range in which to react.
+  + Class name: `DoubleSetting`
+  + Min value: `1.0`
+  + Min slider value: `1.0`
+  + <u>Default value</u>: `5.0`
+  + Max value: `Infinity`
+  + Max slider value: `10.0`
+
++ #### Ignore Friends
+  Don't react to players added as friends.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
+
++ #### Toggle Off
+  Disables Auto Leave after usage.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `false`
+
 [Go back to module ⬆️](#auto-leave)
 ***
 
 
 ## Auto Light
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLight.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLight.java)
 
 ### Shows best place to place light source block.
 
@@ -184,7 +193,7 @@ Please note that all content after this text is **generated** through automated 
 + #### Blocks
   Light blocks to check.
   + Class name: `BlockListSetting`
-  + <u>Default value</u>: `Torch`
+  + <u>Default value</u>: `Факел`
 
 + #### Place
   Place blocks.
@@ -250,28 +259,9 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Login
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLogin.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLogin.java)
 
-### Automatically logs in your account.
-
-+ #### Login Command
-  Command to login.
-  + Class name: `StringSetting`
-  + <u>Default string</u>: `/login 1234`
-
-+ #### Server Only
-  Use Auto Login only on server.
-  + Class name: `BoolSetting`
-  + <u>Default value</u>: `true`
-
-+ #### Delay
-  Delay before send command in ticks (20 ticks = 1 sec).
-  + Class name: `IntSetting`
-  + Min value: `1`
-  + Min slider value: `1`
-  + <u>Default value</u>: `20`
-  + Max value: `2147483647`
-  + Max slider value: `40`
+### Automatically logs in your account using /login.
 
 [Go back to module ⬆️](#auto-login)
 ***
@@ -279,7 +269,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Sleep
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoSleep.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoSleep.java)
 
 ### Gets into bed automatically for you.
 
@@ -342,7 +332,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Auto Sneak
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoSneak.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/AutoSneak.java)
 
 ### Automatically sneaks at block edge (idea by kokqi).
 
@@ -400,7 +390,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Dm Spam
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/DmSpam.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/DmSpam.java)
 
 ### Spams messages in players direct messages.
 
@@ -490,7 +480,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Entity Use
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/EntityUse.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/EntityUse.java)
 
 ### Right clicks on entities with item in your hand.
 
@@ -537,11 +527,26 @@ Please note that all content after this text is **generated** through automated 
 ***
 
 
+## Instructions
+
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/Instructions.java)
+
+### Runs commands one by one with different delays and number of cycles.
+
+[Go back to module ⬆️](#instructions)
+***
+
+
 ## Item Sucker
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ItemSucker.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ItemSucker.java)
 
-### Automatically collects items on the ground, with various customizable behaviors.
+### Automatically collects items on the ground
+
++ #### Only Pickupable
+  Only pickup items that can be picked up.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
 
 + #### Item Filtering Mode
   Defines how items will be filtered when using the item sucker.
@@ -552,15 +557,15 @@ Please note that all content after this text is **generated** through automated 
 + #### Item Whitelist
   Items to be exclusively collected by the item sucker.
   + Class name: `ItemListSetting`
-  + <u>Default value</u>: `Diamond`
+  + <u>Default value</u>: `Алмаз`
 
 + #### Item Blacklist
   Items which the item sucker should ignore.
   + Class name: `ItemListSetting`
-  + <u>Default value</u>: `Poisonous Potato`
+  + <u>Default value</u>: `Ядовитый картофель`
 
 + #### Sucking Range
-  Range within which the item sucker can collect items, measured in blocks.
+  Range within which the Baritone can collect items.
   + Class name: `DoubleSetting`
   + Min value: `1.0`
   + Min slider value: `1.0`
@@ -568,24 +573,72 @@ Please note that all content after this text is **generated** through automated 
   + Max value: `Infinity`
   + Max slider value: `25.0`
 
-+ #### Modify Speed
-  Whether or not the speed of the player should be altered when using the item sucker.
++ #### Only On Ground
+  Only collect items that are on the floor.
   + Class name: `BoolSetting`
   + <u>Default value</u>: `true`
 
-+ #### Movement Speed
++ #### Move Mode
+  Set the move mode of the item sucker.
+  + Class name: `EnumSetting`
+  + Available values: `TP`, `Baritone`
+  + <u>Default value</u>: `TP`
+
++ #### Item Range
+  Range to which Baritone will go to collect items.
+  + Class name: `IntSetting`
+  + Min value: `0`
+  + Min slider value: `0`
+  + <u>Default value</u>: `0`
+  + Max value: `2147483647`
+  + Max slider value: `10`
+
++ #### Tp To Origin
+  Automatically teleport player to initial position once all items have been collected.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
+
++ #### Return To Origin
+  Automatically return player to initial position once all items have been collected.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
+
++ #### Return Range
+  Range within which the Baritone will return to its initial position.
+  + Class name: `IntSetting`
+  + Min value: `0`
+  + Min slider value: `0`
+  + <u>Default value</u>: `0`
+  + Max value: `2147483647`
+  + Max slider value: `10`
+
++ #### Max Wait Time
+  Maximum time after teleport to wait.
+  + Class name: `IntSetting`
+  + Min value: `1`
+  + Min slider value: `1`
+  + <u>Default value</u>: `10`
+  + Max value: `2147483647`
+  + Max slider value: `10`
+
++ #### Reset Time After Tp
+  Reset wait time after teleport.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
+
++ #### Modify Speed
+  Whether or not the speed of the player should be altered when using Baritone.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
+
++ #### Move Speed
   Modifies the player's movement speed when 'Modify Speed' is enabled.
   + Class name: `DoubleSetting`
   + Min value: `1.0`
   + Min slider value: `1.0`
-  + <u>Default value</u>: `20.0`
+  + <u>Default value</u>: `10.0`
   + Max value: `Infinity`
   + Max slider value: `30.0`
-
-+ #### Return To Origin
-  Automatically return the player to their initial position once all items have been collected.
-  + Class name: `BoolSetting`
-  + <u>Default value</u>: `true`
 
 [Go back to module ⬆️](#item-sucker)
 ***
@@ -593,7 +646,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Jump Flight
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/JumpFlight.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/JumpFlight.java)
 
 ### Flight that using jumps for fly. No fall recommended.
 
@@ -635,7 +688,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Jump Jump
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/JumpJump.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/JumpJump.java)
 
 ### Makes you jump higher than normal using multiple jumps.
 
@@ -663,7 +716,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Placer
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/Placer.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/Placer.java)
 
 ### Places blocks in range.
 
@@ -685,6 +738,11 @@ Please note that all content after this text is **generated** through automated 
   + <u>Default value</u>: `4.0`
   + Max value: `Infinity`
   + Max slider value: `6.0`
+
++ #### Render Each Block
+  Render each block in placer area.
+  + Class name: `BoolSetting`
+  + <u>Default value</u>: `true`
 
 + #### Use Delay
   Use delay between placing blocks.
@@ -715,7 +773,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Slot Click
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/SlotClick.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/SlotClick.java)
 
 ### Module that automates clicking on slots.
 
@@ -797,7 +855,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Z Aimbot
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ZAimbot.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ZAimbot.java)
 
 ### Smart aimbot that takes many settings into account when targeting.
 
@@ -904,7 +962,7 @@ Please note that all content after this text is **generated** through automated 
 
 ## Z Kill Aura
 
-[Go back to category ⬆️](#meteorist) | [Open class source 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ZKillaura.java)
+[Go back to category ⬆️](#meteorist) | [Open class source code 📖](../blob/main/src/main/java/zgoly/meteorist/modules/ZKillaura.java)
 
 ### Killaura which only attacks target if you aim at it.
 
