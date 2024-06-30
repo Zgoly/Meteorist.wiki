@@ -1,5 +1,5 @@
 > [!NOTE]
-> On this page will be published various documentation and information for modules, commands and other suff. Please note that this page is manually updated; if you want to check the **generated pages**, you can visit [Modules](../Modules), [Commands](../Commands) and [Presets](../Presets).
+> On this page will be published various documentation and information for modules, commands and other suff. Please note that this page is manually updated; if you want to check the **generated pages**, you can visit [Modules](../wiki/Modules), [Commands](../wiki/Commands) and [Presets](../wiki/Presets).
 
 # 🧱 Modules
 
