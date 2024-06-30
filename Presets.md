@@ -15,7 +15,6 @@ Additional presets for Meteor.
   + Shadow: `true`
   + Border: `0`
   + Shown: `Always`
-  + Condition: ``
   + Custom Scale: `false`
   + Scale: `1.0`
   + Background: `false`
@@ -37,7 +36,6 @@ Additional presets for Meteor.
   + Shadow: `true`
   + Border: `0`
   + Shown: `Always`
-  + Condition: ``
   + Custom Scale: `false`
   + Scale: `1.0`
   + Background: `false`
@@ -59,7 +57,6 @@ Additional presets for Meteor.
   + Shadow: `true`
   + Border: `0`
   + Shown: `Always`
-  + Condition: ``
   + Custom Scale: `false`
   + Scale: `1.0`
   + Background: `false`
@@ -81,7 +78,6 @@ Additional presets for Meteor.
   + Shadow: `true`
   + Border: `0`
   + Shown: `Always`
-  + Condition: ``
   + Custom Scale: `false`
   + Scale: `1.0`
   + Background: `false`
