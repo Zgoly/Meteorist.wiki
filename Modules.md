@@ -1,5 +1,15 @@
 # Modules
 ## Meteorist
+### Auto Crafter
+[[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/autocrafter/AutoCrafter.java)
+
+Automatically craft items.
+
+> [!NOTE]
+> This module has additional functionality that cannot be displayed on this page.
+
+---
+
 ### Auto Feed
 [[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/AutoFeed.java)
 
@@ -119,12 +129,12 @@ Writes command in chat when health level is low.
 ### Auto Interact
 [[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/AutoInteract.java)
 
-Automatically interact with interactable blocks like doors, trapdoors, etc.
+Automatically interacts with interactable blocks like doors, trapdoors, etc.
 
 + #### Blocks
   The block to interact with.
   + Type: `BlockListSetting`
-  + **Default**: `Block{minecraft:oak_door}`, `Block{minecraft:iron_door}`, `Block{minecraft:oak_fence_gate}`, `Block{minecraft:spruce_fence_gate}`, `Block{minecraft:birch_fence_gate}`, `Block{minecraft:jungle_fence_gate}`, `Block{minecraft:acacia_fence_gate}`, `Block{minecraft:cherry_fence_gate}`, `Block{minecraft:dark_oak_fence_gate}`, `Block{minecraft:mangrove_fence_gate}`, `Block{minecraft:bamboo_fence_gate}`, `Block{minecraft:spruce_door}`, `Block{minecraft:birch_door}`, `Block{minecraft:jungle_door}`, `Block{minecraft:acacia_door}`, `Block{minecraft:cherry_door}`, `Block{minecraft:dark_oak_door}`, `Block{minecraft:mangrove_door}`, `Block{minecraft:bamboo_door}`, `Block{minecraft:crimson_fence_gate}`, `Block{minecraft:warped_fence_gate}`, `Block{minecraft:crimson_door}`, `Block{minecraft:warped_door}`, `Block{minecraft:copper_door}`, `Block{minecraft:exposed_copper_door}`, `Block{minecraft:oxidized_copper_door}`, `Block{minecraft:weathered_copper_door}`, `Block{minecraft:waxed_copper_door}`, `Block{minecraft:waxed_exposed_copper_door}`, `Block{minecraft:waxed_oxidized_copper_door}`, `Block{minecraft:waxed_weathered_copper_door}`
+  + **Default**: `Block{minecraft:oak_door}`, `Block{minecraft:iron_door}`, `Block{minecraft:oak_fence_gate}`, `Block{minecraft:spruce_fence_gate}`, `Block{minecraft:birch_fence_gate}`, `Block{minecraft:jungle_fence_gate}`, `Block{minecraft:acacia_fence_gate}`, `Block{minecraft:cherry_fence_gate}`, `Block{minecraft:dark_oak_fence_gate}`, `Block{minecraft:pale_oak_fence_gate}`, `Block{minecraft:mangrove_fence_gate}`, `Block{minecraft:bamboo_fence_gate}`, `Block{minecraft:spruce_door}`, `Block{minecraft:birch_door}`, `Block{minecraft:jungle_door}`, `Block{minecraft:acacia_door}`, `Block{minecraft:cherry_door}`, `Block{minecraft:dark_oak_door}`, `Block{minecraft:pale_oak_door}`, `Block{minecraft:mangrove_door}`, `Block{minecraft:bamboo_door}`, `Block{minecraft:crimson_fence_gate}`, `Block{minecraft:warped_fence_gate}`, `Block{minecraft:crimson_door}`, `Block{minecraft:warped_door}`, `Block{minecraft:copper_door}`, `Block{minecraft:exposed_copper_door}`, `Block{minecraft:oxidized_copper_door}`, `Block{minecraft:weathered_copper_door}`, `Block{minecraft:waxed_copper_door}`, `Block{minecraft:waxed_exposed_copper_door}`, `Block{minecraft:waxed_oxidized_copper_door}`, `Block{minecraft:waxed_weathered_copper_door}`
   + Filter: `Lambda expression (cannot be displayed)`
 
 + #### Inner Range
@@ -165,54 +175,18 @@ Automatically interact with interactable blocks like doors, trapdoors, etc.
 ### Auto Leave
 [[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/AutoLeave.java)
 
-Automatically leaves if entity in range.
+Automatically leaves if player with specific name joins the server.
 
-+ #### Entities
-  Entity types to react on.
-  + Type: `EntityTypeListSetting`
-  + **Default**: `{entity.minecraft.player}`
-  + Filter: `Lambda expression (cannot be displayed)`
-  + Groups: `animal`, `wateranimal`, `monster`, `ambient`, `misc`
-
-+ #### Mode
-  The mode used.
-  + Type: `EnumSetting`
-  + **Default**: `Logout`
-  + Values: `Logout`, `Commands`
-  + Suggestions: `Logout`, `Commands`
++ #### Player Names
+  Player names to react on.
+  + Type: `StringListSetting`
+  + **Default**: `Notch`
 
 + #### Message
   Message to show after logging out.
   + Type: `StringSetting`
-  + **Default**: `[Auto Leave] Found entity in radius.`
+  + **Default**: `[AutoLeave] Player joined: {player}`
   + Wide: `false`
-
-+ #### Commands
-  Commands to send.
-  + Type: `StringListSetting`
-  + **Default**: `/spawn`
-
-+ #### Delay
-  Delay after sending a commands in ticks (20 ticks = 1 sec).
-  + Type: `IntSetting`
-  + **Default**: `20`
-  + Min: `1`
-  + Max: `2147483647`
-  + Slider Min: `1`
-  + Slider Max: `40`
-  + No Slider: `false`
-
-+ #### Range
-  Range in which to react.
-  + Type: `DoubleSetting`
-  + **Default**: `5.0`
-  + Min: `1.0`
-  + Max: `Infinity`
-  + Slider Min: `1.0`
-  + Slider Max: `10.0`
-  + On Slider Release: `false`
-  + Decimal Places: `3`
-  + No Slider: `false`
 
 + #### Ignore Friends
   Don't react to players added as friends.
@@ -609,7 +583,7 @@ Automatically controls the boat for you.
 + #### Left Collision Size
   The size of the left collision.
   + Type: `Vector3dSetting`
-  + **Default**: `( 1,000E+0  1,000E+0  1,000E+0)`
+  + **Default**: `( 1.000E+0  1.000E+0  1.000E+0)`
   + Min: `-Infinity`
   + Max: `Infinity`
   + Slider Min: `0.0`
@@ -621,7 +595,7 @@ Automatically controls the boat for you.
 + #### Left Collision Offset
   The offset of the left collision.
   + Type: `Vector3dSetting`
-  + **Default**: `( 1,000E+0  0,000E+0 -1,000E+0)`
+  + **Default**: `( 1.000E+0  0.000E+0 -1.000E+0)`
   + Min: `-Infinity`
   + Max: `Infinity`
   + Slider Min: `0.0`
@@ -633,7 +607,7 @@ Automatically controls the boat for you.
 + #### Right Collision Size
   The size of the right collision.
   + Type: `Vector3dSetting`
-  + **Default**: `( 1,000E+0  1,000E+0  1,000E+0)`
+  + **Default**: `( 1.000E+0  1.000E+0  1.000E+0)`
   + Min: `-Infinity`
   + Max: `Infinity`
   + Slider Min: `0.0`
@@ -645,7 +619,7 @@ Automatically controls the boat for you.
 + #### Right Collision Offset
   The offset of the right collision.
   + Type: `Vector3dSetting`
-  + **Default**: `( 1,000E+0  0,000E+0  1,000E+0)`
+  + **Default**: `( 1.000E+0  0.000E+0  1.000E+0)`
   + Min: `-Infinity`
   + Max: `Infinity`
   + Slider Min: `0.0`
@@ -803,7 +777,7 @@ Spams messages in players direct messages.
   + No Slider: `false`
 
 + #### Disable Trigger
-  Defines when to auto-disable messaging: 'None' - never; 'NoMoreMessages' - when there are no more messages to send; 'NoMorePlayers' - when there are no more players to send messages to.
+  'None' - never; 'NoMoreMessages' - no more messages to send; 'NoMorePlayers' - no more players to send messages to.
   + Type: `EnumSetting`
   + **Default**: `None`
   + Values: `None`, `NoMoreMessages`, `NoMorePlayers`
@@ -1031,17 +1005,23 @@ Allows you to place blocks on a grid.
 ### Instructions
 [[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/instructions/Instructions.java)
 
-Runs commands one by one with different delays and number of cycles.
+Runs commands with different delays and number of cycles. Supports Starscript.
 
 > [!NOTE]
 > This module has additional functionality that cannot be displayed on this page.
+
++ #### Print Debug Info
+  Logs debug information to the chat. Not intended for the module, but for the command.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
 
 ---
 
 ### Item Sucker
 [[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/ItemSucker.java)
 
-Automatically collects items on the ground
+Automatically picks up dropped items.
 
 + #### Only Pickupable
   Only pickup items that can be picked up.
@@ -1057,7 +1037,7 @@ Automatically collects items on the ground
   + Suggestions: `Whitelist`, `Blacklist`
 
 + #### Item Whitelist
-  Items to be exclusively collected by the item sucker.
+  Items to be exclusively picked up by the item sucker.
   + Type: `ItemListSetting`
   + **Default**: `minecraft:diamond`
   + Bypass Filter When Saving And Loading: `false`
@@ -1069,7 +1049,7 @@ Automatically collects items on the ground
   + Bypass Filter When Saving And Loading: `false`
 
 + #### Sucking Range
-  Range within which the Baritone can collect items.
+  Range within which the Baritone can pick up items.
   + Type: `DoubleSetting`
   + **Default**: `5.0`
   + Min: `1.0`
@@ -1081,7 +1061,7 @@ Automatically collects items on the ground
   + No Slider: `false`
 
 + #### Only On Ground
-  Only collect items that are on the floor.
+  Only pick up items that are on the floor.
   + Type: `BoolSetting`
   + **Default**: `true`
   + SUGGESTIONS: `true`, `false`, `toggle`
@@ -1089,12 +1069,18 @@ Automatically collects items on the ground
 + #### Move Mode
   Set the move mode of the item sucker.
   + Type: `EnumSetting`
-  + **Default**: `TP`
-  + Values: `TP`, `Baritone`
-  + Suggestions: `TP`, `Baritone`
+  + **Default**: `Teleport`
+  + Values: `Teleport`, `Baritone`
+  + Suggestions: `Teleport`, `Baritone`
+
++ #### Check Collisions
+  Check if player can teleport to an item and not collide with blocks.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
 
 + #### Item Range
-  Range to which Baritone will go to collect items.
+  The radius within which Baritone will attempt to pick up items (relative to the item's position).
   + Type: `IntSetting`
   + **Default**: `0`
   + Min: `0`
@@ -1104,29 +1090,13 @@ Automatically collects items on the ground
   + No Slider: `false`
 
 + #### Tp To Origin
-  Automatically teleport player to initial position once all items have been collected.
+  Automatically teleport player to initial position once all items have been picked up.
   + Type: `BoolSetting`
   + **Default**: `true`
   + SUGGESTIONS: `true`, `false`, `toggle`
 
-+ #### Return To Origin
-  Automatically return player to initial position once all items have been collected.
-  + Type: `BoolSetting`
-  + **Default**: `true`
-  + SUGGESTIONS: `true`, `false`, `toggle`
-
-+ #### Return Range
-  Range within which the Baritone will return to its initial position.
-  + Type: `IntSetting`
-  + **Default**: `0`
-  + Min: `0`
-  + Max: `2147483647`
-  + Slider Min: `0`
-  + Slider Max: `10`
-  + No Slider: `false`
-
-+ #### Max Wait Time
-  Maximum time after teleport to wait.
++ #### Wait Time
+  Time to wait after teleport (in ticks).
   + Type: `IntSetting`
   + **Default**: `10`
   + Min: `1`
@@ -1136,10 +1106,26 @@ Automatically collects items on the ground
   + No Slider: `false`
 
 + #### Reset Time After Tp
-  Reset wait time after teleport.
+  Resets wait time after teleport.
   + Type: `BoolSetting`
   + **Default**: `true`
   + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Return To Origin
+  Automatically return player to initial position once all items have been picked up.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Return Range
+  The radius within which Baritone will return to its initial position (relative to the initial position).
+  + Type: `IntSetting`
+  + **Default**: `0`
+  + Min: `0`
+  + Max: `2147483647`
+  + Slider Min: `0`
+  + Slider Max: `10`
+  + No Slider: `false`
 
 + #### Modify Speed
   Whether or not the speed of the player should be altered when using Baritone.
@@ -1158,6 +1144,57 @@ Automatically collects items on the ground
   + On Slider Release: `false`
   + Decimal Places: `3`
   + No Slider: `false`
+
++ #### Disable On Item Count
+  Disables the module when a certain number of items are picked up.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Item Count Mode
+  Defines how the maximum number of items to pick up is calculated.
+  + Type: `EnumSetting`
+  + **Default**: `Stacks`
+  + Values: `Stacks`, `Items`
+  + Suggestions: `Stacks`, `Items`
+
++ #### Max Item Count
+  Maximum number of items to pick up.
+  + Type: `IntSetting`
+  + **Default**: `10`
+  + Min: `1`
+  + Max: `2147483647`
+  + Slider Min: `1`
+  + Slider Max: `10`
+  + No Slider: `false`
+
++ #### Max Item At Once
+  Maximum number of hitboxes to render at once.
+  + Type: `IntSetting`
+  + **Default**: `10`
+  + Min: `1`
+  + Max: `2147483647`
+  + Slider Min: `1`
+  + Slider Max: `10`
+  + No Slider: `false`
+
++ #### Show Teleport Box
+  Displays player hitbox at items position when using "Teleport" move mode.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Side Color
+  The color of the sides of box.
+  + Type: `ColorSetting`
+  + **Default**: `0 0 255 40`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Line Color
+  The color of the lines of box.
+  + Type: `ColorSetting`
+  + **Default**: `0 0 255 100`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
 
 ---
 
@@ -1232,6 +1269,710 @@ Makes you jump higher than normal using multiple jumps.
   + Slider Min: `1`
   + Slider Max: `10`
   + No Slider: `false`
+
+---
+
+### Nerd Vision
+[[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/NerdVision.java)
+
+Allows you to visualize various game mechanics/farms.
+
++ #### Spawn Ranges Enabled
+  Enables spawn range rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Spawn Range Sphere Type
+  Choose how spawn ranges are visualized: default spherical or cubic grid representation.
+  + Type: `EnumSetting`
+  + **Default**: `Default`
+  + Values: `Default`, `Cubic`
+  + Suggestions: `Default`, `Cubic`
+
++ #### Center Position Type
+  Selects the type of position for the center.
+  + Type: `EnumSetting`
+  + **Default**: `Pos`
+  + Values: `BlockPos`, `Pos`
+  + Suggestions: `BlockPos`, `Pos`
+
++ #### Center Position
+  Sets the position for the center.
+  + Type: `Vector3dSetting`
+  + **Default**: `( 0.000E+0  0.000E+0  0.000E+0)`
+  + Min: `-Infinity`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Center Block Position
+  Sets the block position for the center.
+  + Type: `BlockPosSetting`
+  + **Default**: `BlockPos{x=0, y=0, z=0}`
+
++ #### Spawn Range Sphere Phi Count
+  Sets the sphere phi count for the spawn range.
+  + Type: `IntSetting`
+  + **Default**: `16`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Spawn Range Sphere Theta Count
+  Sets the sphere theta count for the spawn range.
+  + Type: `IntSetting`
+  + **Default**: `16`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Idle Range Sphere Phi Count
+  Sets the sphere phi count for the idle range.
+  + Type: `IntSetting`
+  + **Default**: `24`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Idle Range Sphere Theta Count
+  Sets the sphere theta count for the idle range.
+  + Type: `IntSetting`
+  + **Default**: `24`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Despawn Range Sphere Phi Count
+  Sets the sphere phi count for the despawn range.
+  + Type: `IntSetting`
+  + **Default**: `32`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Despawn Range Sphere Theta Count
+  Sets the sphere theta count for the despawn range.
+  + Type: `IntSetting`
+  + **Default**: `32`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Center Position Mode
+  Determines how the center is calculated: relative to the player or absolute.
+  + Type: `EnumSetting`
+  + **Default**: `Relative`
+  + Values: `Relative`, `Absolute`
+  + Suggestions: `Relative`, `Absolute`
+
++ #### Display Center Position
+  Displays the center position indicator.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Center Position Size
+  Sets the size of the center position indicator.
+  + Type: `Vector3dSetting`
+  + **Default**: `( 1.000E+0  0.000E+0  1.000E+0)`
+  + Min: `-Infinity`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Center Position Shape Mode
+  Sets the shape mode for the center position.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Center Position Side Color
+  Sets the center position side color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 255 1`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Center Position Line Color
+  Sets the center position line color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 255 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Spawn Range Enabled
+  Enables spawn range rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Spawn Sphere Range
+  Sets the spawn sphere range.
+  + Type: `DoubleSetting`
+  + **Default**: `24.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `24.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Spawn Block Sphere Range
+  Sets the spawn sphere range.
+  + Type: `IntSetting`
+  + **Default**: `24`
+  + Min: `1`
+  + Max: `2147483647`
+  + Slider Min: `1`
+  + Slider Max: `24`
+  + No Slider: `false`
+
++ #### Spawn Range Shape Mode
+  Sets the shape mode for the spawn range.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Spawn Range Side Color
+  Sets the spawn range side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Spawn Range Line Color
+  Sets the spawn range line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Idle Range Enabled
+  Enables idle range rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Idle Sphere Range
+  Sets the idle sphere range.
+  + Type: `DoubleSetting`
+  + **Default**: `32.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `32.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Idle Block Sphere Range
+  Sets the idle sphere range.
+  + Type: `IntSetting`
+  + **Default**: `32`
+  + Min: `1`
+  + Max: `2147483647`
+  + Slider Min: `1`
+  + Slider Max: `32`
+  + No Slider: `false`
+
++ #### Idle Range Shape Mode
+  Sets the shape mode for the idle range.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Idle Range Side Color
+  Sets the idle range side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Idle Range Line Color
+  Sets the idle range line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Despawn Range Enabled
+  Enables despawn range rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Despawn Sphere Range
+  Sets the despawn sphere range.
+  + Type: `DoubleSetting`
+  + **Default**: `128.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `128.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Despawn Block Sphere Range
+  Sets the despawn sphere range.
+  + Type: `IntSetting`
+  + **Default**: `128`
+  + Min: `1`
+  + Max: `2147483647`
+  + Slider Min: `1`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Despawn Range Shape Mode
+  Sets the shape mode for the despawn range.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Despawn Range Side Color
+  Sets the despawn range side color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Despawn Range Line Color
+  Sets the despawn range line color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Enabled
+  Enables turtle eggs rendering.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Range Size
+  Sets the size of the turtle eggs range.
+  + Type: `Vector3dSetting`
+  + **Default**: `( 4.700E+1  7.000E+0  4.700E+1)`
+  + Min: `-Infinity`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Range Enabled
+  Enables turtle eggs range rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Range Shape Mode
+  Sets the shape mode for the turtle eggs range.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Range Side Color
+  Sets the turtle eggs range side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 255 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Range Line Color
+  Sets the turtle eggs range line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 255 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Zombies Range Enabled
+  Enables turtle eggs zombies range rendering.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Zombies Range Shape Mode
+  Sets the shape mode for the turtle eggs zombies range.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Zombies Range Side Color
+  Sets the turtle eggs zombies range side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Zombies Range Line Color
+  Sets the turtle eggs zombies range line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Aggression Render Enabled
+  Enables turtle eggs aggression render.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Aggression Egg Render Enabled
+  Enables turtle eggs aggression egg render.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Aggression Egg Render Shape Mode
+  Sets the shape mode for the turtle eggs aggression render.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Aggression Egg Render Side Color
+  Sets the turtle eggs aggression render side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Aggression Zombie Render Enabled
+  Enables turtle eggs aggression zombie render.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Aggression Egg Render Line Color
+  Sets the turtle eggs aggression render line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Aggression Zombie Render Shape Mode
+  Sets the shape mode for the turtle eggs aggression render.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Aggression Zombie Render Side Color
+  Sets the turtle eggs aggression render side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Aggression Zombie Render Line Color
+  Sets the turtle eggs aggression render line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Enabled
+  Enables spawners rendering.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Render Sphere Enabled
+  Enables spawners render sphere rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Render Sphere Visualization Type
+  Choose how spawners render spheres are visualized: default spherical or cubic grid representation.
+  + Type: `EnumSetting`
+  + **Default**: `Default`
+  + Values: `Default`, `Cubic`
+  + Suggestions: `Default`, `Cubic`
+
++ #### Render Sphere Phi Count
+  Sets the sphere phi count for the spawners render sphere.
+  + Type: `IntSetting`
+  + **Default**: `16`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Render Sphere Theta Count
+  Sets the sphere theta count for the spawners render sphere.
+  + Type: `IntSetting`
+  + **Default**: `16`
+  + Min: `4`
+  + Max: `2147483647`
+  + Slider Min: `4`
+  + Slider Max: `128`
+  + No Slider: `false`
+
++ #### Render Sphere Shape Mode
+  Sets the shape mode for the spawners render sphere.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Render Sphere Side Color
+  Sets the spawners render sphere side color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Render Sphere Line Color
+  Sets the spawners render sphere line color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Detecting Zone Enabled
+  Enables spawners detecting zone rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Detecting Zone Shape Mode
+  Sets the shape mode for the spawners detecting zone.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Detecting Zone Side Color
+  Sets the spawners detecting zone side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 255 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Detecting Zone Line Color
+  Sets the spawners detecting zone line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 255 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Spawning Zone Enabled
+  Enables spawners spawning zone rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Spawning Zone Rounding
+  Round spawning zone size to block size.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Spawning Zone Shape Mode
+  Sets the shape mode for the spawners spawning zone.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Spawning Zone Side Color
+  Sets the spawners spawning zone side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Spawning Zone Line Color
+  Sets the spawners spawning zone line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Active Spawner Enabled
+  Enables spawners active spawner rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Active Spawner Shape Mode
+  Sets the shape mode for the spawners active spawner.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Active Spawner Side Color
+  Sets the spawners active spawner side color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Active Spawner Line Color
+  Sets the spawners active spawner line color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Inactive Spawner Enabled
+  Enables spawners inactive spawner rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Inactive Spawner Shape Mode
+  Sets the shape mode for the spawners inactive spawner.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Inactive Spawner Side Color
+  Sets the spawners inactive spawner side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Inactive Spawner Line Color
+  Sets the spawners inactive spawner line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 0 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Render Debug Info Enabled
+  Enables debug info rendering for the spawners render.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Render Debug Info Offset
+  Sets the spawners render debug info offset.
+  + Type: `Vector3dSetting`
+  + **Default**: `( 0.000E+0  0.000E+0  0.000E+0)`
+  + Min: `-Infinity`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Render Debug Info Size
+  Sets the spawners render debug info size.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Render Debug Info Margin
+  Sets the vertical margin between debug info pairs.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Render Debug Info Allowed Keys
+  Sets the spawners render debug info allowed keys.
+  + Type: `StringListSetting`
+  + **Default**: `Delay`, `RequiredPlayerRange`
+
++ #### Enabled
+  Enables iron golems rendering.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Detecting Zone Enabled
+  Enables iron golems detecting zone rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Detecting Zone Size
+  Sets the iron golems detecting zone size.
+  + Type: `Vector3dSetting`
+  + **Default**: `( 3.200E+1  3.200E+1  3.200E+1)`
+  + Min: `-Infinity`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Detecting Zone Shape Mode
+  Sets the shape mode for the iron golems detecting zone.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Detecting Zone Side Color
+  Sets the iron golems detecting zone side color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 255 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Detecting Zone Line Color
+  Sets the iron golems detecting zone line color.
+  + Type: `ColorSetting`
+  + **Default**: `255 255 255 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Spawning Zone Enabled
+  Enables iron golems spawning zone rendering.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Spawning Zone Size
+  Sets the iron golems spawning zone size.
+  + Type: `Vector3dSetting`
+  + **Default**: `( 1.700E+1  1.300E+1  1.700E+1)`
+  + Min: `-Infinity`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Spawning Zone Shape Mode
+  Sets the shape mode for the iron golems spawning zone.
+  + Type: `EnumSetting`
+  + **Default**: `Both`
+  + Values: `Lines`, `Sides`, `Both`
+  + Suggestions: `Lines`, `Sides`, `Both`
+
++ #### Spawning Zone Side Color
+  Sets the iron golems spawning zone side color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 10`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
+
++ #### Spawning Zone Line Color
+  Sets the iron golems spawning zone line color.
+  + Type: `ColorSetting`
+  + **Default**: `0 255 0 255`
+  + SUGGESTIONS: `0 0 0 255`, `225 25 25 255`, `25 225 25 255`, `25 25 225 255`, `255 255 255 255`
 
 ---
 
@@ -1325,6 +2066,16 @@ Places blocks in range.
 
 ---
 
+### Range Actions
+[[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/rangeactions/RangeActions.java)
+
+Combined functionality of different range actions.
+
+> [!NOTE]
+> This module has additional functionality that cannot be displayed on this page.
+
+---
+
 ### Slot Click
 [[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/slotclick/SlotClick.java)
 
@@ -1408,6 +2159,18 @@ Smart aimbot that takes many settings into account when targeting.
   + **Default**: `true`
   + SUGGESTIONS: `true`, `false`, `toggle`
 
++ #### Target Movement Prediction
+  Amount to predict the target's movement when aiming.
+  + Type: `DoubleSetting`
+  + **Default**: `0.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `20.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
 + #### Aim Target
   Part of the target entity's body to aim at.
   + Type: `EnumSetting`
@@ -1435,18 +2198,6 @@ Smart aimbot that takes many settings into account when targeting.
   + Max: `Infinity`
   + Slider Min: `0.1`
   + Slider Max: `10.0`
-  + On Slider Release: `false`
-  + Decimal Places: `3`
-  + No Slider: `false`
-
-+ #### Target Movement Prediction
-  Amount to predict the target's movement when aiming.
-  + Type: `DoubleSetting`
-  + **Default**: `0.0`
-  + Min: `0.0`
-  + Max: `Infinity`
-  + Slider Min: `0.0`
-  + Slider Max: `20.0`
   + On Slider Release: `false`
   + Decimal Places: `3`
   + No Slider: `false`
@@ -1628,3 +2379,386 @@ Killaura which only attacks target if you aim at it.
   + Type: `BoolSetting`
   + **Default**: `true`
   + SUGGESTIONS: `true`, `false`, `toggle`
+
+---
+
+### Zoom Plus
+[[📖 Source code]](../blob/main/src/main/java/zgoly/meteorist/modules/ZoomPlus.java)
+
+Advanced Zoom module with more customizable settings.
+
++ #### Zoom Factor
+  The factor by which to zoom.
+  + Type: `DoubleSetting`
+  + **Default**: `6.0`
+  + Min: `2.0`
+  + Max: `Infinity`
+  + Slider Min: `2.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Scroll Step
+  The step size for scrolling.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Save Scroll Step
+  Whether to save the scroll step value between sessions.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Cinematic
+  Enables cinematic mode when zooming.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Cinematic Factor
+  The factor for cinematic mode.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.1`
+  + Max: `Infinity`
+  + Slider Min: `0.1`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Normalize Cinematic
+  Whether to normalize cinematic mode.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Normalize Sensitivity
+  Whether to normalize sensitivity.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Sensitivity Normalization Factor
+  The factor for normalized sensitivity.
+  + Type: `DoubleSetting`
+  + **Default**: `0.5`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Normalize Zoom
+  Whether to normalize zoom.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Zoom Normalization Factor
+  The factor for normalized zoom.
+  + Type: `DoubleSetting`
+  + **Default**: `0.25`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Hide HUD
+  Whether to hide the HUD.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Render Hands
+  Whether to render hands.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Allow Scroll
+  Whether to allow zoom scrolling.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Instant Zoom In
+  Whether to zoom in instantly.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Easing Style
+  The easing style for zooming in.
+  + Type: `EnumSetting`
+  + **Default**: `Quint`
+  + Values: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+  + Suggestions: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+
++ #### Easing Direction
+  The direction of the easing for zooming in.
+  + Type: `EnumSetting`
+  + **Default**: `Out`
+  + Values: `In`, `Out`, `InOut`, `OutIn`
+  + Suggestions: `In`, `Out`, `InOut`, `OutIn`
+
++ #### Easing Duration
+  The duration of the easing for zooming in.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.1`
+  + Max: `Infinity`
+  + Slider Min: `0.1`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Play Sound
+  Whether to play a sound when zooming in.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Sound
+  Sound to play.
+  + Type: `SoundEventListSetting`
+  + **Default**: `minecraft.ui.toast.in`
+
++ #### Sound Pitch
+  Pitch of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.5`
+  + Slider Max: `2.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Sound Volume
+  Volume of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `0.25`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `1.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Instant Zoom Out
+  Whether to zoom out instantly.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Easing Style
+  The easing style for zooming out.
+  + Type: `EnumSetting`
+  + **Default**: `Quint`
+  + Values: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+  + Suggestions: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+
++ #### Easing Direction
+  The direction of the easing for zooming out.
+  + Type: `EnumSetting`
+  + **Default**: `Out`
+  + Values: `In`, `Out`, `InOut`, `OutIn`
+  + Suggestions: `In`, `Out`, `InOut`, `OutIn`
+
++ #### Easing Duration
+  The duration of the easing for zooming out.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.1`
+  + Max: `Infinity`
+  + Slider Min: `0.1`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Play Sound
+  Whether to play a sound when zooming out.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Sound
+  Sound to play.
+  + Type: `SoundEventListSetting`
+  + **Default**: `minecraft.ui.toast.out`
+
++ #### Sound Pitch
+  Pitch of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.5`
+  + Slider Max: `2.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Sound Volume
+  Volume of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `0.25`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `1.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Instant Scroll In
+  Whether to scroll in instantly.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Easing Style
+  The easing style for scrolling in.
+  + Type: `EnumSetting`
+  + **Default**: `Quint`
+  + Values: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+  + Suggestions: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+
++ #### Easing Direction
+  The direction of the easing for scrolling in.
+  + Type: `EnumSetting`
+  + **Default**: `Out`
+  + Values: `In`, `Out`, `InOut`, `OutIn`
+  + Suggestions: `In`, `Out`, `InOut`, `OutIn`
+
++ #### Easing Duration
+  The duration of the easing for scrolling in.
+  + Type: `DoubleSetting`
+  + **Default**: `0.5`
+  + Min: `0.1`
+  + Max: `Infinity`
+  + Slider Min: `0.1`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Play Sound
+  Whether to play a sound when scrolling in.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Sound
+  Sound to play.
+  + Type: `SoundEventListSetting`
+  + **Default**: `minecraft.item.spyglass.use`
+
++ #### Sound Pitch
+  Pitch of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.5`
+  + Slider Max: `2.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Sound Volume
+  Volume of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `0.5`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `1.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Instant Scroll Out
+  Whether to scroll out instantly.
+  + Type: `BoolSetting`
+  + **Default**: `false`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Easing Style
+  The easing style for scrolling out.
+  + Type: `EnumSetting`
+  + **Default**: `Quint`
+  + Values: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+  + Suggestions: `Linear`, `Sine`, `Quad`, `Cubic`, `Quart`, `Quint`, `Expo`, `Circ`, `Back`, `Elastic`, `Bounce`
+
++ #### Easing Direction
+  The direction of the easing for scrolling out.
+  + Type: `EnumSetting`
+  + **Default**: `Out`
+  + Values: `In`, `Out`, `InOut`, `OutIn`
+  + Suggestions: `In`, `Out`, `InOut`, `OutIn`
+
++ #### Easing Duration
+  The duration of the easing for scrolling out.
+  + Type: `DoubleSetting`
+  + **Default**: `0.5`
+  + Min: `0.1`
+  + Max: `Infinity`
+  + Slider Min: `0.1`
+  + Slider Max: `10.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Play Sound
+  Whether to play a sound when scrolling out.
+  + Type: `BoolSetting`
+  + **Default**: `true`
+  + SUGGESTIONS: `true`, `false`, `toggle`
+
++ #### Sound
+  Sound to play.
+  + Type: `SoundEventListSetting`
+  + **Default**: `minecraft.item.spyglass.stop_using`
+
++ #### Sound Pitch
+  Pitch of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `1.0`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.5`
+  + Slider Max: `2.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
+
++ #### Sound Volume
+  Volume of the sound.
+  + Type: `DoubleSetting`
+  + **Default**: `0.5`
+  + Min: `0.0`
+  + Max: `Infinity`
+  + Slider Min: `0.0`
+  + Slider Max: `1.0`
+  + On Slider Release: `false`
+  + Decimal Places: `3`
+  + No Slider: `false`
